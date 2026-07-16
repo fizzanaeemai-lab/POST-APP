@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  
+    <link rel="stylesheet" href="index1.css">
+</head>
+<body>
+    <nav class="navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <!-- <img src="/docs/5.3/assets/brand/bootstrap-logo.svg" alt="Logo" width="30" height="24" class="d-inline-block align-text-top"> -->
+      SIGN UP 
+    </a>
+  </div>
+</nav>
+  
+    <!-- Letters+numbers only, 8-20 characters -->
+
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-sm-12 col-md-6 col-lg-4">
+                <div class="card p-4 shadow">
+                    <h4 class="text-center mb-4" style="color: #66D0BC;">Create Account</h4>
+
+                    <form id="signupForm">
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" id="password" required>
+                            <div class="form-text">Letters + numbers only, 8-20 characters</div>
+                            <br><br>
+                            <button onclick="google">Continue with Google</button>
+                        </div>
+
+
+                        <div class="d-grid">
+                            <button type="button" onclick="signup()" class="btn btn-primary btn-lg">
+                                Sign Up
+                            </button>
+                        </div>
+                    </form>
+
+                    <p class="text-center mt-3">
+                        Already have an account? <a href="login.html" style="color: #66D0BC;">Login</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+  
+    <script type="module" src="signup.js"></script>
+</body>
+</html>

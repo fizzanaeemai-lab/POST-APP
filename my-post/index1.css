@@ -1,0 +1,79 @@
+.navbar {
+    background-color: #66D0BC;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ====================== BUTTON STYLING ====================== */
+
+.btn-primary {
+    background-color: #66D0BC;
+    border-color: #66D0BC;
+    color: white;
+}
+
+/* Hover pe color same rahega */
+.btn-primary:hover {
+    background-color: #66D0BC !important;
+    border-color: #66D0BC !important;
+    color: white;
+}
+
+/* Active/Clicked state bhi same color */
+.btn-primary:active,
+.btn-primary:focus {
+    background-color: #66D0BC !important;
+    border-color: #66D0BC !important;
+    color: white;
+    box-shadow: 0 0 0 0.2rem rgba(171, 71, 188, 0.25);
+}
+
+/* Other buttons (like in post page) */
+.btn {
+    color: white;
+    background-color: #66D0BC;
+}
+
+.btn:hover {
+    background-color: #66D0BC !important;
+    color: white;
+}
+
+.btn:active {
+    background-color: #66D0BC !important;
+}
+
+/* Form focus effect */
+.form-control:focus {
+    border-color: #66D0BC;
+    box-shadow: #66D0BC;
+}
+
+.form-text {
+    color: #666;
+}
+
+/* Image selection in post page */
+.images img {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.images img:hover {
+    transform: scale(1.3);
+}
+
+.selectedImg {
+    border: 3px solid #66D0BC;
+}

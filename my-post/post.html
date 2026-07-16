@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+      
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="index1.css">
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+<!-- 
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+      </ul> -->
+
+      <!-- Search bar right corner -->
+      <form class="d-flex ms-auto" role="search">
+        <input id="searchinput" class="form-control me-2" type="search" placeholder="Search">
+        <button onclick="searchpost()" class="btn btn-outline-success" type="button">Search</button>
+      </form>
+
+    </div>
+  </div>
+</nav>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card p-3 m-2">
+            <div class="mb-3">
+              <label for="exampleInputEmail1" class="form-label">Title</label>
+              <input
+                type="text"
+                class="form-control"
+                id="title"
+                aria-describedby="emailHelp"
+              />
+            </div>
+            <div class="mb-3">
+              <label for="exampleFormControlTextarea1" class="form-label"
+                >Description</label
+              >
+              <textarea
+                class="form-control"
+                id="description"
+                rows="3"
+              ></textarea>
+            </div>
+            <div class="mb-3 d-flex images justify-content-around">
+              <img class="bgImg" onclick="selectImg('5e1334fd-0682-4c8c-9cc7-e8b14a6ca3e7.png')" src="./5e1334fd-0682-4c8c-9cc7-e8b14a6ca3e7.png" alt="">
+              <img class="bgImg" onclick="selectImg('images.jfif')" src="./images.jfif" alt="">
+              <img class="bgImg" onclick="selectImg('download.jfif')" src="./download.jfif" alt="">
+              <!-- <img class="bgImg" onclick="selectImg('download (1).jfif')" src="download (1).jfif" alt="">
+              <img class="bgImg" onclick="selectImg('download (2).jfif')" src="download (2).jfif" alt=""> -->
+            </div>
+            <button
+              onclick="post()"
+              type="submit"
+              class="btn btn-primary ms-auto"
+            >
+              Post
+            </button>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-6 col-lg-8">
+          <div id="posts" class="posts m-2"></div>
+        </div>
+      </div>
+    </div>
+    <!-- Supabase cdn  -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+ <script src="post.js"></script>
+ 
+</body>
+</html>
+
+
+<!-- index -->
+
+
+
+
+  
